@@ -6,8 +6,8 @@ SKTilemapTile objects are those added to SKTilemapLayers and drawn to screen. Th
 
 ## Properties
 
-* **TileData**: `let tileData: SKTilemapTileData` - _The tile data this tile represents._
-* **Sprite**: `let sprite: SKSpriteNode` - _The sprite of this tile._
+* **tileData**: `let tileData: SKTilemapTileData` - _The tile data this tile represents._
+* **sprite**: `let sprite: SKSpriteNode` - _The sprite of this tile._
 
 ## Functions
 ### Initialization
