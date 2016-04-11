@@ -6,12 +6,12 @@ The SKTilemapLayer object contains all of the SKTilemapTile objects used to draw
 
 ## Properties
 
-* **Offset**: `let offset: CGPoint` - _The offset from the SKTilemap layer position._
-* **Tilemap**: `let tilemap: SKTilemap` - _The tilemap object this layer belongs to._
-* **Tiles**: `private var tiles: [[SKTilemapTile?]]` - _A 2D array representing the tiles belonging to this layer._
-* **Size**: `private var size: CGSize` - _Computed property. The size of the layer in tiles._
-* **TileSize**: `private var tileSize: CGSize` - _Computed property. The size of each tile._
-* **Properties**: `var properties: [String : String]` - _Properties as defined in the .tmx file the map was loaded from._
+* **offset**: `let offset: CGPoint` - _The offset from the SKTilemap layer position._
+* **tilemap**: `let tilemap: SKTilemap` - _The tilemap object this layer belongs to._
+* **tiles**: `private var tiles: [[SKTilemapTile?]]` - _A 2D array representing the tiles belonging to this layer._
+* **size**: `private var size: CGSize` - _Computed property. The size of the layer in tiles._
+* **tileSize**: `private var tileSize: CGSize` - _Computed property. The size of each tile._
+* **properties**: `var properties: [String : String]` - _Properties as defined in the .tmx file the map was loaded from._
 
 ## Functions
 ### Initialization
