@@ -10,14 +10,14 @@ The SKTilemap class is the main class you will be using when dealing directly wi
 
 ## Properties
 
-* **Version**: `var version: Double` - _The current version of the tilemap as defined in the .tmx file the map was loaded from._
-* **Size**: `let size: CGSize` - _The size of the tilemap in tiles._
-* **Tile Size**: `let tileSize: CGSize` - _The size of each tile within the tilemap._
-* **Orientation**: `let orientation: SKTilemapOrientation` - _Supported types at the moment are "Orthogonal" or "Isometric"_
-* **Tilesets**: `private var tilesets: Set<SKTilemapTileset>` - _Tilesets used by this tilemap._
-* **Tile Layers**: `private var tileLayers: Set<SKTilemapLayer>` - _Tile Layers the tilemap contains._
-* **Object Groups**: `private var objectGroups: Set<SKTilemapObjectGroup>` - _Object Groups the tilemap contains._
-* **Properties**: `var properties: [String : String]` - _Properties as defined in the .tmx file the map was loaded from._
+* **version**: `var version: Double` - _The current version of the tilemap as defined in the .tmx file the map was loaded from._
+* **size**: `let size: CGSize` - _The size of the tilemap in tiles._
+* **tileSize**: `let tileSize: CGSize` - _The size of each tile within the tilemap._
+* **orientation**: `let orientation: SKTilemapOrientation` - _Supported types at the moment are "Orthogonal" or "Isometric"_
+* **tilesets**: `private var tilesets: Set<SKTilemapTileset>` - _Tilesets used by this tilemap._
+* **tileLayers**: `private var tileLayers: Set<SKTilemapLayer>` - _Tile Layers the tilemap contains._
+* **objectGroups**: `private var objectGroups: Set<SKTilemapObjectGroup>` - _Object Groups the tilemap contains._
+* **properties**: `var properties: [String : String]` - _Properties as defined in the .tmx file the map was loaded from._
 
 ## Functions
 ### Tilesets
