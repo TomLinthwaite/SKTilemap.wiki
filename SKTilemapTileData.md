@@ -6,12 +6,11 @@ The SKTilemapTileData class is a unique representation or blueprint of a single 
 
 ## Properties
 
-* **Version**: `var version: Double` - _The current version of the tilemap as defined in the .tmx file the map was loaded from._
-* **ID**: `let id: Int` - _A unique ID used to identify this tileData within the tileset. If loading from a .tmx file this will be the GID._
-* **Tileset**: `weak var tileset: SKTilemapTileset!` - _The tileset this tileData belongs to._
-* **Texture**: `let texture: SKTexture` - _The texture used by SKTilemapTile objects that have this tileData."_
-* **Source**: `private var tilesets: Set<SKTilemapTileset>` - _Contains the path to the original file used to load the texture. An empty string indicates the tileset used a sprite sheet to generate this tileData._
-* **Properties**: `var properties: [String : String]` - _Properties as defined in the .tmx file the map was loaded from._
+* **id**: `let id: Int` - _A unique ID used to identify this tileData within the tileset. If loading from a .tmx file this will be the GID._
+* **tileset**: `weak var tileset: SKTilemapTileset!` - _The tileset this tileData belongs to._
+* **texture**: `let texture: SKTexture` - _The texture used by SKTilemapTile objects that have this tileData."_
+* **source**: `private var tilesets: Set<SKTilemapTileset>` - _Contains the path to the original file used to load the texture. An empty string indicates the tileset used a sprite sheet to generate this tileData._
+* **properties**: `var properties: [String : String]` - _Properties as defined in the .tmx file the map was loaded from._
 
 ## Functions
 ### Initialization
