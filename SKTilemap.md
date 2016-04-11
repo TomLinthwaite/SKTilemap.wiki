@@ -4,6 +4,10 @@
 ### Overview
 The SKTilemap class is the main class you will be using when dealing directly with your tilemap. It contains all of the tile layers, object groups and tilesets as well as other general settings for your map.
 
+## Initialization
+* **init** `init(size: CGSize, tileSize: CGSize, orientation: SKTilemapOrientation)`
+* **init** `init?(filename: String, tmxParserAttributes attributes: [String : String])`
+
 ## Properties
 
 * **Version**: `var version: Double` - _The current version of the tilemap as defined in the .tmx file the map was loaded from._
