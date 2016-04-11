@@ -6,15 +6,31 @@ The SKTilemapLayer object contains all of the SKTilemapTile objects used to draw
 
 ## Properties
 
-* **Version**: `var version: Double` - _The current version of the tilemap as defined in the .tmx file the map was loaded from._
-* **ID**: `let id: Int` - _A unique ID used to identify this tileData within the tileset. If loading from a .tmx file this will be the GID._
-* **Tileset**: `weak var tileset: SKTilemapTileset!` - _The tileset this tileData belongs to._
-* **Texture**: `let texture: SKTexture` - _The texture used by SKTilemapTile objects that have this tileData."_
-* **Source**: `private var tilesets: Set<SKTilemapTileset>` - _Contains the path to the original file used to load the texture. An empty string indicates the tileset used a sprite sheet to generate this tileData._
-* **Properties**: `var properties: [String : String]` - _Properties as defined in the .tmx file the map was loaded from._
+* **Offset**: `let offset: CGPoint` - _The offset from the SKTilemap layer position._
+* **Tilemap**: `let tilemap: SKTilemap` - _The tilemap object this layer belongs to._
+* **Tiles**: `private var tiles: [[SKTilemapTile?]]` - _A 2D array representing the tiles belonging to this layer._
+* **Size**: `private var size: CGSize` - _Computed property. The size of the layer in tiles._
+* **TileSize**: `private var tileSize: CGSize` - _Computed property. The size of each tile._
 
 ## Functions
 ### Initialization
 
-* **init** `init(id: Int, texture: SKTexture, tileset: SKTilemapTileset)`
-* **init** `init(id: Int, imageNamed source: String, tileset: SKTilemapTileset)`
+* **init** `init(tilemap: SKTilemap, name: String, offset: CGPoint = CGPointZero)`
+* **init** `init?(tilemap: SKTilemap, tmxParserAttributes attributes: [String : String])`
+
+### Tiles
+
+* **initializeTilesWithData** `func initializeTilesWithData(data: [Int]) -> Bool`
+* **isValidCoord** `func isValidCoord(x x: Int, y: Int) -> Bool`
+* **removeTile** `func removeTile(x x: Int, y: Int) -> SKTilemapTile?`
+* **removeAllTiles** `func removeAllTiles()`
+* **tileAt** `func tileAt(x x: Int, y: Int) -> SKTilemapTile?`
+* **tileAt** `func tileAt(position position: CGPoint) -> SKTilemapTile?`
+* **setTileAt** `func setTileAt(x x: Int, y: Int, tile: SKTilemapTile?) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
+* **setTileAt** `func setTileAt(x x: Int, y: Int, id: Int) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
+
+### Tile Coordinates & Positioning
+
+* **tilePositionAt** `func tilePositionAt(x x: Int, y: Int) -> CGPoint`
+* **coordAtPosition** `func coordAtPosition(positionInLayer: CGPoint, round: Bool = true) -> CGPoint?`
+* **coordAtTouchPosition** `func coordAtTouchPosition(touch: UITouch, round: Bool = true) -> CGPoint?`
