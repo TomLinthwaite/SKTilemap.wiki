@@ -11,6 +11,7 @@ The SKTilemapLayer object contains all of the SKTilemapTile objects used to draw
 * **Tiles**: `private var tiles: [[SKTilemapTile?]]` - _A 2D array representing the tiles belonging to this layer._
 * **Size**: `private var size: CGSize` - _Computed property. The size of the layer in tiles._
 * **TileSize**: `private var tileSize: CGSize` - _Computed property. The size of each tile._
+* **Properties**: `var properties: [String : String]` - _Properties as defined in the .tmx file the map was loaded from._
 
 ## Functions
 ### Initialization
