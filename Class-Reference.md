@@ -1,1 +1,0 @@
-[SKTilemap](https://github.com/TomLinthwaite/SKTilemap/wiki/)
