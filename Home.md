@@ -8,4 +8,4 @@
 * [SKTilemapTile](https://github.com/TomLinthwaite/SKTilemap/wiki/SKTilemapTile)
 * [SKTilemapObjectGroup](https://github.com/TomLinthwaite/SKTilemap/wiki/SKTilemapObjectGroup)
 * [SKTilemapObject](https://github.com/TomLinthwaite/SKTilemap/wiki/SKTilemapObject)
-* [SKTilemapParser](https://github.com/TomLinthwaite/SKTilemap/wiki/SKTilemapParser)
+* SKTilemapParser
