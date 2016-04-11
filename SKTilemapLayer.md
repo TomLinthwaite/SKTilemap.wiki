@@ -23,15 +23,17 @@ The SKTilemapLayer object contains all of the SKTilemapTile objects used to draw
 
 * **initializeTilesWithData** `func initializeTilesWithData(data: [Int]) -> Bool`
 * **isValidCoord** `func isValidCoord(x x: Int, y: Int) -> Bool`
-* **removeTile** `func removeTile(x x: Int, y: Int) -> SKTilemapTile?`
+* **removeTileAtCoord** `func removeTileAtCoord(x: Int, _ y: Int) -> SKTilemapTile?`
+* **removeTileAtCoord** `func removeTileAtCoord(coord: CGPoint) -> SKTilemapTile?`
 * **removeAllTiles** `func removeAllTiles()`
-* **tileAt** `func tileAt(x x: Int, y: Int) -> SKTilemapTile?`
-* **tileAt** `func tileAt(position position: CGPoint) -> SKTilemapTile?`
-* **setTileAt** `func setTileAt(x x: Int, y: Int, tile: SKTilemapTile?) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
-* **setTileAt** `func setTileAt(x x: Int, y: Int, id: Int) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
+* **tileAtCoord** `func tileAtCoord(x: Int, _ y: Int) -> SKTilemapTile?`
+* **tileAtCoord** `func tileAtCoord(coord: CGPoint) -> SKTilemapTile?`
+* **tileAtPosition** `func tileAtPosition(positionInLayer: CGPoint) -> SKTilemapTile?`
+* **setTileAtCoord** `func setTileAtCoord(x: Int, _ y: Int, tile: SKTilemapTile?) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
+* **setTileAtCoord** `func setTileAtCoord(x: Int, _ y: Int, id: Int) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
 
 ### Tile Coordinates & Positioning
 
-* **tilePositionAt** `func tilePositionAt(x x: Int, y: Int) -> CGPoint`
+* **tilePositionAtCoord** `func tilePositionAtCoord(x x: Int, y: Int) -> CGPoint`
 * **coordAtPosition** `func coordAtPosition(positionInLayer: CGPoint, round: Bool = true) -> CGPoint?`
 * **coordAtTouchPosition** `func coordAtTouchPosition(touch: UITouch, round: Bool = true) -> CGPoint?`
