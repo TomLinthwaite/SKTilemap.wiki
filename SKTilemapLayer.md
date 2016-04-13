@@ -36,6 +36,6 @@ The SKTilemapLayer object contains all of the SKTilemapTile objects used to draw
 
 ### Tile Coordinates & Positioning
 
-* **tilePositionAtCoord** `func tilePositionAtCoord(x: Int, _ y: Int) -> CGPoint`
-* **coordAtPosition** `func coordAtPosition(positionInLayer: CGPoint, round: Bool = true) -> CGPoint?`
-* **coordAtTouchPosition** `func coordAtTouchPosition(touch: UITouch, round: Bool = true) -> CGPoint?`
+* **tilePositionAtCoord** `func tilePositionAtCoord(x: Int, _ y: Int, offset: CGPoint = CGPointZero) -> CGPoint`
+* **coordAtPosition** `func coordAtPosition(positionInLayer: CGPoint, offset: CGPoint = CGPointZero, round: Bool = true) -> CGPoint?`
+* **coordAtTouchPosition** `func coordAtTouchPosition(touch: UITouch, offset: CGPoint = CGPointZero, round: Bool = true) -> CGPoint?`
