@@ -13,3 +13,8 @@ SKTilemapTile objects are those added to SKTilemapLayers and drawn to screen. Th
 ### Initialization
 
 * **init** `init(tileData: SKTilemapTileData)`
+
+### Animation
+
+* **playAnimation** `func playAnimation(tilemap: SKTilemap, loopForever: Bool = true)`
+* **stopAnimation** `func stopAnimation()`
