@@ -29,6 +29,7 @@ The SKTilemapLayer object contains all of the SKTilemapTile objects used to draw
 * **tileAtCoord** `func tileAtCoord(x: Int, _ y: Int) -> SKTilemapTile?`
 * **tileAtCoord** `func tileAtCoord(coord: CGPoint) -> SKTilemapTile?`
 * **tileAtPosition** `func tileAtPosition(positionInLayer: CGPoint) -> SKTilemapTile?`
+* **tileAtTouchPosition** `func tileAtTouchPosition(touch: UITouch, offset: CGPoint = CGPointZero) -> SKTilemapTile?`
 * **setTileAtCoord** `func setTileAtCoord(x: Int, _ y: Int, tile: SKTilemapTile?) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
 * **setTileAtCoord** `func setTileAtCoord(coord: CGPoint, tile: SKTilemapTile?) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
 * **setTileAtCoord** `func setTileAtCoord(x: Int, _ y: Int, id: Int) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
