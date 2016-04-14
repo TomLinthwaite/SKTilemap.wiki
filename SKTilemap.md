@@ -29,6 +29,7 @@ The SKTilemap class is the main class you will be using when dealing directly wi
 ### Tile Layers
 
 * **add** `func add(tileLayer tileLayer: SKTilemapLayer, zPosition: CGFloat? = nil) -> SKTilemapLayer?`
+* **getLayers** `func getLayers() -> Set<SKTilemapLayer>`
 * **getLayer** `func getLayer(name name: String) -> SKTilemapLayer?`
 * **removeLayer** `func removeLayer(name name: String) -> SKTilemapLayer?`
 * **centerLayer** `private func centerLayer(layer: SKTilemapLayer)`
