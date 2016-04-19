@@ -4,10 +4,6 @@
 ### Overview
 The SKTilemap class is the main class you will be using when dealing directly with your tilemap. It contains all of the tile layers, object groups and tilesets as well as other general settings for your map.
 
-## Initialization
-* **init** `init(size: CGSize, tileSize: CGSize, orientation: SKTilemapOrientation)`
-* **init** `init?(filename: String, tmxParserAttributes attributes: [String : String])`
-
 ## Properties
 
 * **version**: `var version: Double` - _The current version of the tilemap as defined in the .tmx file the map was loaded from._
@@ -20,6 +16,10 @@ The SKTilemap class is the main class you will be using when dealing directly wi
 * **properties**: `var properties: [String : String]` - _Properties as defined in the .tmx file the map was loaded from._
 
 ## Functions
+### Initialization
+* **init** `init(size: CGSize, tileSize: CGSize, orientation: SKTilemapOrientation)`
+* **init** `init?(filename: String, tmxParserAttributes attributes: [String : String])`
+
 ### Tilesets
 
 * **add** `func add(tileset tileset: SKTilemapTileset) -> SKTilemapTileset?`
@@ -33,6 +33,7 @@ The SKTilemap class is the main class you will be using when dealing directly wi
 * **getLayer** `func getLayer(name name: String) -> SKTilemapLayer?`
 * **removeLayer** `func removeLayer(name name: String) -> SKTilemapLayer?`
 * **centerLayer** `private func centerLayer(layer: SKTilemapLayer)`
+* **clipTilesOutOfBounds** `func clipTilesOutOfBounds(scale: CGFloat = 1.0, tileBufferSize: CGFloat = 2)`
 
 ### Object Groups
 
