@@ -30,6 +30,7 @@ The SKTilemapLayer object contains all of the SKTilemapTile objects used to draw
 * **tileAtCoord** `func tileAtCoord(coord: CGPoint) -> SKTilemapTile?`
 * **tileAtPosition** `func tileAtPosition(positionInLayer: CGPoint) -> SKTilemapTile?`
 * **tileAtTouchPosition** `func tileAtTouchPosition(touch: UITouch, offset: CGPoint = CGPointZero) -> SKTilemapTile?`
+* **tileAtScreenPosition** `func tileAtScreenPosition(position: CGPoint, offset: CGPoint = CGPointZero) -> SKTilemapTile?`
 * **setTileAtCoord** `func setTileAtCoord(x: Int, _ y: Int, tile: SKTilemapTile?) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
 * **setTileAtCoord** `func setTileAtCoord(coord: CGPoint, tile: SKTilemapTile?) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
 * **setTileAtCoord** `func setTileAtCoord(x: Int, _ y: Int, id: Int) -> (tileSet: SKTilemapTile?, tileRemoved: SKTilemapTile?)`
@@ -40,3 +41,5 @@ The SKTilemapLayer object contains all of the SKTilemapTile objects used to draw
 * **tilePositionAtCoord** `func tilePositionAtCoord(x: Int, _ y: Int, offset: CGPoint = CGPointZero) -> CGPoint`
 * **coordAtPosition** `func coordAtPosition(positionInLayer: CGPoint, offset: CGPoint = CGPointZero, round: Bool = true) -> CGPoint?`
 * **coordAtTouchPosition** `func coordAtTouchPosition(touch: UITouch, offset: CGPoint = CGPointZero, round: Bool = true) -> CGPoint?`
+* **coordAtScreenPosition** `func coordAtScreenPosition(position: CGPoint, offset: CGPoint = CGPointZero, round: Bool = true, mustBeValid: Bool = true) -> CGPoint?`
+* **clipTilesOutOfBounds** `func clipTilesOutOfBounds(bounds: CGRect? = nil, scale: CGFloat = 1.0, tileBufferSize: CGFloat = 2)`
