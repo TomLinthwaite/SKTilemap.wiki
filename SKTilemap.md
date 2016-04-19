@@ -13,6 +13,8 @@ The SKTilemap class is the main class you will be using when dealing directly wi
 * **tilesets**: `private var tilesets: Set<SKTilemapTileset>` - _Tilesets used by this tilemap._
 * **tileLayers**: `private var tileLayers: Set<SKTilemapLayer>` - _Tile Layers the tilemap contains._
 * **objectGroups**: `private var objectGroups: Set<SKTilemapObjectGroup>` - _Object Groups the tilemap contains._
+* **displayBounds**: `var displayBounds: CGRect?` - _The display bounds the viewable area of this tilemap should be constrained to. Tiles positioned outside this rectangle will not be shown. This should speed up performance for large tilemaps. If this property is not set the SKView bounds will be used instead as default.._
+* **enableTileClipping**: `var properties: [String : String]` - _Set this to true to use tile clipping when rendering this tilemap. Must be set after the tilemap is either a descendant of a scene or the displayBounds property has been set._
 * **properties**: `var properties: [String : String]` - _Properties as defined in the .tmx file the map was loaded from._
 
 ## Functions
