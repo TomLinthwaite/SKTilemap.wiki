@@ -21,5 +21,6 @@ An object group loaded from a .tmx file. Contains all objects within that group,
 * **addObject** `func addObject(object: SKTilemapObject) -> SKTilemapObject?`
 * **getObject** `func getObject(id id: Int) -> SKTilemapObject?`
 * **getObjectAtCoord** `func getObjectAtCoord(x: Int, _ y: Int) -> SKTilemapObject?`
+* **getObjectAtCoord** `func getObjectAtCoord(coord: CGPoint) -> SKTilemapObject?`
 * **getObjects** `func getObjects(name name: String) -> [SKTilemapObject]`
 * **getObjects** `func getObjects(type type: String) -> [SKTilemapObject]`
